@@ -1,7 +1,7 @@
 {
   "name": "seo-geo-ai-auditor",
   "version": "1.0.0",
-  "description": "Technical SEO and GEO auditor for ChatGPT, Perplexity, and Google AI Overviews. Zero-dependency CLIs to score HTML/URLs, validate JSON-LD, and generate llms.txt.",
+  "description": "Technical SEO & GEO auditor for ChatGPT, Perplexity & Google AI Overviews with JSON-LD & llms.txt CLIs | Kiểm toán SEO kỹ thuật & GEO cho ChatGPT, Perplexity, Google AI Overviews",
   "author": "VBC",
   "license": "MIT",
   "repository": "https://github.com/vbc-official/seo-geo-ai-auditor",
