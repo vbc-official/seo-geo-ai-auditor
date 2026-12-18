@@ -1,0 +1,16 @@
+# {{SITE_NAME}}
+
+> {{SITE_SUMMARY}}
+
+## Core Documentation
+- [Home]({{BASE_URL}}/): Primary entry point and overview of services.
+- [Guides]({{BASE_URL}}/guides): Technical playbooks, benchmarks, and architecture references.
+- [FAQ]({{BASE_URL}}/faq): Direct answers to common product and implementation questions.
+
+## Machine-Readable Endpoints
+- [Sitemap]({{BASE_URL}}/sitemap.xml): Canonical URL index for crawlers.
+- [Robots]({{BASE_URL}}/robots.txt): Crawler access rules including AI search user-agents.
+
+## Optional
+- [About]({{BASE_URL}}/about): Organization background, leadership credentials, and contact details.
+- [Changelog]({{BASE_URL}}/changelog): Release notes and dated updates.
